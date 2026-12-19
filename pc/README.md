@@ -170,7 +170,8 @@
 复用 **Project Babble**（https://github.com/SummerSigh/ProjectBabble）的
 ONNX 模型与 45 维口部参数/OSC 地址约定，遵循其
 **Babble Software Distribution License 1.0**（非商业、同协议开源、保留声明）。
-本项目为个人自用工具，不得商用；若要分发，需按该协议开源并保留声明，
-详见 `NOTICE-Babble.md`。
+本项目为个人自用工具，不得商用；若要分发，需按该协议开源并保留声明。
+许可全文见 [`LICENSE`](LICENSE)，模型与归属说明见 [`NOTICE-Babble.md`](NOTICE-Babble.md)
+与 [`NOTICE-Babble-model.md`](NOTICE-Babble-model.md)。
 
 模型文件位置：`models/EFFB0E11BS128V7.5/onnx/model.onnx`（约 22.5 MB）。
