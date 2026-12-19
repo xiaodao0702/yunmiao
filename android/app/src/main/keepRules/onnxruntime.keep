@@ -1,0 +1,5 @@
+# ONNX Runtime Java/Android: classes and JNI entry points are resolved by name.
+-keep class ai.onnxruntime.** { *; }
+-keepclasseswithmembernames,includedescriptorclasses class ai.onnxruntime.** {
+    native <methods>;
+}
