@@ -1,0 +1,16 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# Local config / secrets (never publish)
+config.json
+keystore.properties
+*.jks
+*.keystore
+*.p12
+local.properties
+.env
